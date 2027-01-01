@@ -32,7 +32,7 @@ export const packages = [
 
 export const carePlans = [
   { name: "Basic Care", subtitle: "Best for small websites", price: "₹999", tone: "green", features: ["Hosting & SSL", "Regular Backups", "Website Monitoring", "Minor Text / Image Changes", "Basic Technical Support"] },
-  { name: "Pro Care", subtitle: "Best for growing websites", price: "₹1,999", tone: "blue", badge: "MOST POPULAR", features: ["Everything in Basic", "Up to 5 Small Changes", "Performance Monitoring", "Security Updates", "Priority Support"] },
+  { name: "Pro Care", subtitle: "Best for growing businesses", price: "₹1,999", tone: "blue", badge: "MOST POPULAR", features: ["Everything in Basic", "Up to 5 Small Changes", "Performance Monitoring", "Security Updates", "Priority Support"] },
   { name: "Premium Care", subtitle: "Best for high performance", price: "₹3,999", tone: "purple", features: ["Everything in Pro", "Unlimited Small Changes", "Advanced Security", "Speed Optimization", "Monthly Report & Insights"] },
 ] as const;
 
