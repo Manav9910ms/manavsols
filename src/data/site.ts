@@ -15,7 +15,8 @@ export const site = {
   ],
   social: [
     { label: "GitHub", href: "https://github.com/Manav9910ms" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/company/manavsols/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/manav-singh-36948a344" },
+    { label: "MANAV SOLS", href: "https://www.linkedin.com/company/manavsols/" },
     { label: "Instagram", href: "https://www.instagram.com/manavsols" },
     { label: "YouTube", href: "https://youtube.com/@manavsols" },
     { label: "WhatsApp Channel", href: "https://whatsapp.com/channel/0029Vb7ShMvCsU9KsGbjdP30" },
